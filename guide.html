@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人形机器人选型指南：六个维度怎么排优先级 · 具身观察</title>
+<meta name="description" content="按形态、尺寸、自由度、算力、价格、续航六个维度筛人形机器人的实操顺序，附宇树、智元、优必选等机型的公开参数对照。">
+<link rel="canonical" href="https://louislili.github.io/embodied-notes/guide.html">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">具身<span>观察</span></a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="guide.html">选型指南</a>
+      <a href="benchmarks.html">评测基准</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:44px">
+  <article class="card">
+    <span class="tag" style="display:inline-block;font-size:12px;letter-spacing:2px;background:var(--accent-soft);color:var(--accent);padding:5px 12px;border-radius:20px">BUYER'S GUIDE</span>
+    <h2 style="margin-top:16px">六步筛出能落地的机型</h2>
+    <p class="lead">选型最容易犯的错，是先被演示视频打动，再回头找参数合理化决定。顺序应该反过来：先定死场景的硬约束，再看谁满足。</p>
+    <ol>
+      <li><strong>移动形态</strong>：平整地面跑配送，轮式比双足省电省事；要有台阶、非结构化地形，才上双足或四足。</li>
+      <li><strong>尺寸与重量</strong>：门框、电梯、工位高度是硬边界；1.7米以上全尺寸机进不了普通客梯，50–80kg 的机器搬运要考虑安全。</li>
+      <li><strong>负载与自由度</strong>：做上下料看单臂负载，做精细操作看手部自由度。<a href="https://guijicankao.com/products/category/dexterous-operation" target="_blank">灵巧操作分类</a>下有单独的一批机型。</li>
+      <li><strong>算力与开发接口</strong>：要自己跑 VLA 或二次开发，先确认算力档位和是否开放接口。<a href="https://guijicankao.com/products/category/secondary-development" target="_blank">支持二次开发的机型</a>可以单独筛。</li>
+      <li><strong>续航</strong>：演示 2 小时和连续干活 8 小时是两回事，按工位节拍算，别按展台算。</li>
+      <li><strong>价格与交付</strong>：最后才看钱。同价位里比的是已有出货量，不是发布时的口号。</li>
+    </ol>
+  </article>
+
+  <article class="card">
+    <h2>几个常被拿来对比的机型</h2>
+    <p>下面这些参数摘自 <a href="https://guijicankao.com/products" target="_blank">产品库</a> 中各机型的公开条目，方便先建立量级概念。更新时间以来源页面为准。</p>
+    <table>
+      <tr><th>机型</th><th>形态</th><th>关键参数</th><th>公开价格</th></tr>
+      <tr><td>宇树 H1</td><td>双足</td><td>19–27 自由度，47kg，续航约 2h</td><td>—</td></tr>
+      <tr><td>宇树 R1</td><td>人形</td><td>约 29kg，20–40 自由度</td><td>¥39,900 起</td></tr>
+      <tr><td>宇树 H2</td><td>人形</td><td>31 自由度，最高 2070 TOPS，站高 1820mm</td><td>¥199,000</td></tr>
+      <tr><td>智元远征 A1</td><td>双足</td><td>175cm / 55kg，49 自由度，最高步速 7km/h</td><td>—</td></tr>
+      <tr><td>优必选 Cruzr S2</td><td>轮式</td><td>176cm / 185kg，单臂负载 15kg</td><td>—</td></tr>
+      <tr><td>节卡 JAKA K1-25</td><td>双臂</td><td>双臂额定负载 50kg，自重 25kg，重复定位 ±0.1mm</td><td>—</td></tr>
+    </table>
+    <p>拿这张表做第一轮淘汰就够了。真要下单，还得按上面六步把自己的场景条件逐条对一遍，尤其是续航和交付能力这两项，展台上几乎看不到。</p>
+  </article>
+
+  <article class="card">
+    <h2>厂商和产品线，怎么顺藤摸瓜</h2>
+    <p>盯一家公司值不值得继续看，比单看一台机器更有用。<a href="https://guijicankao.com/companies" target="_blank">公司库</a>里按厂商归了产品数，宇树、智元、优必选、逐际动力这几家的条目都不少，顺着就能看出各自的产品线布局。</p>
+    <p>比如同一家厂商既有全尺寸人形，也有轻量款和四足，说明它在用不同形态覆盖不同预算和场景；如果只有一款展示机，采购时就要多问一句量产和交付。</p>
+    <p>资讯那一栏也能配合着看，<a href="https://guijicankao.com/posts" target="_blank">最新动态</a>里新品发布、批量出货、价格调整都有记录，能判断一台机器是停留在发布阶段，还是真的在出货。</p>
+  </article>
+
+  <article class="card">
+    <h2>常见误区</h2>
+    <ul>
+      <li><strong>自由度越高越好</strong>：自由度高意味着控制难度和维护成本也高，够用就行。</li>
+      <li><strong>算力越大越聪明</strong>：算力是上限，实际表现看模型和任务适配。</li>
+      <li><strong>发布会参数等于交付参数</strong>：以量产机规格书为准。</li>
+      <li><strong>只看整机不看零部件</strong>：电机、舵机、雷达的品牌决定了后期维修和二开的余地。</li>
+    </ul>
+    <p><a href="index.html">← 回到首页</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">具身观察 · 机器人与具身智能选型笔记 &nbsp;|&nbsp; <a href="about.html">关于本站</a></div>
+</footer>
+</body>
+</html>
