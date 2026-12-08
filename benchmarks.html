@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>具身操作评测基准速览：HandEdit、ManiGuard、SoftVTBench · 具身观察</title>
+<meta name="description" content="几个具身智能评测基准在测什么：灵巧手图像编辑、操作安全规范、可变形物体视觉触觉、仿真到真实统一基准，附资料库入口。">
+<link rel="canonical" href="https://louislili.github.io/embodied-notes/benchmarks.html">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">具身<span>观察</span></a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="guide.html">选型指南</a>
+      <a href="benchmarks.html">评测基准</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:44px">
+  <article class="card">
+    <span class="tag" style="display:inline-block;font-size:12px;letter-spacing:2px;background:var(--accent-soft);color:var(--accent);padding:5px 12px;border-radius:20px">BENCHMARKS</span>
+    <h2 style="margin-top:16px">别只看成功率，先看它在测什么</h2>
+    <p class="lead">一个 benchmark 报出 90% 成功率，不说明机器能干活。先看任务集、看失败怎么算、看是不是真机跑的，这个数字才有意义。</p>
+    <p>下面几个都收在 <a href="https://guijicankao.com/reviews" target="_blank">评测库</a> 里，按方向挑了六个，方便对照着看它们各自卡在哪一环。</p>
+  </article>
+
+  <article class="card">
+    <h2>六个值得盯的基准</h2>
+    <table>
+      <tr><th>基准</th><th>关注方向</th><th>为什么值得看</th></tr>
+      <tr><td><a href="https://guijicankao.com/reviews/handedit-benchmark" target="_blank">HandEdit</a></td><td>灵巧手图像编辑数据集</td><td>把手部动作和视觉编辑放在一起评，看手部的精细控制</td></tr>
+      <tr><td><a href="https://guijicankao.com/reviews/robosynchallenge-benchmark" target="_blank">RoboSynChallenge</a></td><td>合成操作技能泛化</td><td>合成数据训出来的策略，能不能迁移到真实操作</td></tr>
+      <tr><td><a href="https://guijicankao.com/reviews/maniguard-safety-benchmark" target="_blank">ManiGuard</a></td><td>机器人操作安全规范</td><td>把「安全」从口号变成可测的规范条目</td></tr>
+      <tr><td><a href="https://guijicankao.com/reviews/softvtbench-deformable-manipulation" target="_blank">SoftVTBench</a></td><td>可变形物体视觉触觉</td><td>布料、软体这类难建模物体，靠视觉+触觉怎么操作</td></tr>
+      <tr><td><a href="https://guijicankao.com/reviews/imbench-benchmark" target="_blank">IMBench</a></td><td>直觉性机器人操作</td><td>评的是策略是否符合人的直觉预期</td></tr>
+      <tr><td><a href="https://guijicankao.com/reviews/robodojo-benchmark" target="_blank">RoboDojo</a></td><td>仿真与真实统一基准</td><td>同一套任务在仿真和真机上对齐，看 sim-to-real 的差距</td></tr>
+    </table>
+  </article>
+
+  <article class="card">
+    <h2>读基准的三个习惯</h2>
+    <ol>
+      <li><strong>先分仿真还是真机</strong>：两者的成功率不能直接比。</li>
+      <li><strong>看任务集覆盖面</strong>：只测抓取的基准，说明不了装配能力。</li>
+      <li><strong>看有没有开源</strong>：有数据集和代码，结果才复现得了。<a href="https://guijicankao.com/open-source" target="_blank">开源项目库</a>和<a href="https://guijicankao.com/datasets" target="_blank">数据集库</a>可以配合着查。</li>
+    </ol>
+    <p>论文方向想系统跟，<a href="https://guijicankao.com/papers" target="_blank">论文库</a>按主题归了 700 多篇，比在arXiv里盲翻省事。</p>
+    <p><a href="index.html">← 回到首页</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">具身观察 · 机器人与具身智能选型笔记 &nbsp;|&nbsp; <a href="about.html">关于本站</a></div>
+</footer>
+</body>
+</html>
