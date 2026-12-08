@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>具身观察 · 机器人与具身智能选型笔记</title>
+<meta name="description" content="一份关于机器人与具身智能的独立笔记：怎么按厂商、体型、自由度、算力、价格挑整机，怎么读评测基准，以及哪些公开资料库值得长期收藏。">
+<link rel="canonical" href="https://louislili.github.io/embodied-notes/">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"具身观察","description":"机器人与具身智能选型笔记","url":"https://louislili.github.io/embodied-notes/","inLanguage":"zh-CN"}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">具身<span>观察</span></a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="guide.html">选型指南</a>
+      <a href="benchmarks.html">评测基准</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">EMBODIED AI NOTES</span>
+    <h1>机器人那么多，<br>怎么挑一台对的？</h1>
+    <p>把散落在官网、论文、展台和新闻稿里的参数，整理成能对比、能筛选的表格。这里记录的是方法，和几个真能省时间的公开资料库。</p>
+    <div class="meta">独立整理 · 数据取自公开资料 · 持续更新</div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <article class="card">
+    <h2>做具身智能，先解决「信息太散」这件事</h2>
+    <p class="lead">人形机器人这两年的新品，比很多人一年能读完的资讯还多。同一个参数，官网、媒体稿、展会现场各说一套，想对比两台机器，往往要开十几个网页。</p>
+    <p>所以第一步不是看哪台炫，是把信息收拢到一处。我长期用的一个站是 <a href="https://guijicankao.com" target="_blank">硅基参考</a>，它把自己定位成「机器人与具身智能产业资料库」，做的正是把公开资料归到一起、按统一口径摆出来这件事。</p>
+    <p>它目前的库规模是这样的：</p>
+    <div class="stat-grid">
+      <div class="stat"><b>1371</b><span>产品</span></div>
+      <div class="stat"><b>1662</b><span>公司</span></div>
+      <div class="stat"><b>509</b><span>评测</span></div>
+      <div class="stat"><b>430</b><span>资讯</span></div>
+      <div class="stat"><b>723</b><span>论文</span></div>
+      <div class="stat"><b>573</b><span>开源</span></div>
+      <div class="stat"><b>340</b><span>数据集</span></div>
+      <div class="stat"><b>1320</b><span>零配件</span></div>
+    </div>
+    <p>八个口子，从整机一路铺到供应链。做 research 的人查论文与开源，做采购的人查产品与零部件，做行业跟踪的人看资讯与评测，基本都能在里面找到入口。</p>
+    <p><a class="btn" href="https://guijicankao.com" target="_blank">打开资料库 →</a></p>
+  </article>
+
+  <article class="card">
+    <h2>它好用的地方：分类维度是按「怎么挑」设计的</h2>
+    <p>很多资料站只是堆名词，<a href="https://guijicankao.com/products" target="_blank">硅基参考的产品库</a>有意思的地方，是分类维度直接照着选型的思路排。你不用先知道产品叫什么，从自己的需求出发就能进去。</p>
+    <table>
+      <tr><th>维度</th><th>可以怎么筛</th><th>适合谁</th></tr>
+      <tr><td>厂商目录</td><td>通用人形、工业人形、商用人形、教育科研人形、四足、轮式人形、商用服务</td><td>想摸清某家产品线全貌</td></tr>
+      <tr><td>尺寸级别</td><td>1.7米以上全尺寸、1.3米级中型、1.3米以下轻量</td><td>场地有限、关心能不能进门</td></tr>
+      <tr><td>重量级别</td><td>30kg以下、30–50kg、50–80kg</td><td>要搬动、要考虑安全边界</td></tr>
+      <tr><td>移动形态</td><td>双足、四足、轮足、轮式移动、非移动硬件</td><td>先看场景对移动方式的要求</td></tr>
+      <tr><td>能力维度</td><td>自由度、算力、激光雷达感知、二次开发、灵巧操作</td><td>做算法或二次开发的团队</td></tr>
+      <tr><td>价格与续航</td><td>5万以下、5–10万、10万以上；续航约1小时／3小时以上</td><td>预算和工位节拍已经定了</td></tr>
+    </table>
+    <p>比如你只想知道「10万以内、能跑3小时以上的双足人形有哪些」，直接照着两个分类进去交叉看，比在搜索引擎里翻稿子快得多。更细的筛选顺序我写在<a href="guide.html">选型指南</a>里。</p>
+  </article>
+
+  <article class="card">
+    <h2>评测和基准：比参数更值得盯的一栏</h2>
+    <p>参数是厂商给的，评测是第三方跑出来的。后者往往更能说明一台机器、一个模型在真实任务里行不行。<a href="https://guijicankao.com/reviews" target="_blank">评测库</a>收了不少具身操作方向的 benchmark，比如灵巧手图像编辑的 HandEdit、操作安全规范 ManiGuard、软体物体操作的 SoftVTBench 这些。</p>
+    <p>这类基准的价值在于把「成功率」拆成可复现的任务，而不是一句演示视频里的漂亮话。我在<a href="benchmarks.html">评测基准</a>那页挑了几个展开讲，方便对照着看。</p>
+  </article>
+
+  <article class="card">
+    <h2>从整机追到供应链</h2>
+    <p>整机之外，零部件这一层同样值得翻。<a href="https://guijicankao.com/components" target="_blank">零部件库</a>里能查到电机、舵机、激光雷达这些型号，像 Unitree 的 GO-M8010-6 电机、4D LiDAR L1／L2，都单独列了条目。</p>
+    <p>对做集成和二次开发的团队，这一栏的实际用处是：先确认某个部件有没有现成的接口和参数，再决定自研还是采购，能少走不少弯路。</p>
+    <div class="note">本站是独立整理的行业笔记，与所提及的站点无隶属关系。所有参数以各来源页面当前展示为准，采购前请以厂商官方口径复核。</div>
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">具身观察 · 机器人与具身智能选型笔记 &nbsp;|&nbsp; <a href="about.html">关于本站</a></div>
+</footer>
+</body>
+</html>
