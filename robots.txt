@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://louislili.github.io/embodied-notes/sitemap.xml
